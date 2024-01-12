@@ -67,19 +67,29 @@ The first step of empirical research is to check for stationarity and if thereâ€
 
 
 ## 5. Model Specifications
-#### Model 1:
+#### Model 1: AR(4)
 
 
-#### Model 2:
+#### Model 2: ARDL(2,2)
 
 
-#### Model 3:
+#### Model 3: ARDL(2,2,2)
 
 ## 6. Forecasting and Analysis
-#### Model 1:
 
 
-#### Model 2:
+#### Model 1: AR(1) forecast
 
 
-#### Model 3:
+##### Calculating the Forecast Error (RMSE and MAE) for Model13
+
+
+
+#### Model 2: ARDL(2,2) forecast
+
+##### Calculating the Forecast Error (RMSE and MAE) for Model 2
+
+
+#### Model 3: ARDL(2,2,2) forecast
+
+##### Calculating the Forecast Error (RMSE and MAE) for Model 3
