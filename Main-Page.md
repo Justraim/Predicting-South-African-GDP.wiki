@@ -64,3 +64,10 @@ The first step of empirical research is to check for stationarity and if thereâ€
 #### Model 3:
 
 ## 6. Forecasting and Analysis
+#### Model 1:
+
+
+#### Model 2:
+
+
+#### Model 3:
