@@ -3,11 +3,11 @@
 ***
 The data on GDP (Gross Domestic Product) is regarded as the important index for assessing national economic development and for judging the operating status of macroeconomics. Forecasting future economic outcomes is a vital component of the decision-making process in central banks for all countries. Therefore, accurate forecasting of GDP is an interesting topic for researchers and policy makers in the field of business in general and economics to frame proper economic development strategies, economic policies, and to allocate funds according to diverse priorities of the government. 
 
-## Project Objective
+## 1. Project Objective
 We will use the statistical techniques in time series analysis to estimate and predict the South African GDP. 
 With this data, we embarked on a journey of data analysis, pre-processing, model selection, and evaluation
 
-## The Dataset and Libraries
+## 2. The Dataset and Libraries
 ### Dataset
 Our main data set consists of quarterly annualised real GDP, quarterly annualised investment, and the real effective exchange rate. This data is obtained from the South African Reserve Bank (SARB) Quarterly Bulletin database from first quarter of 1970 to fourth quarter of 2021. The real GDP series is constructed using real-time data on GDP obtained from the South African Reserve Bank (SARB). 
 
@@ -30,3 +30,31 @@ After making the necessary imports, we load data on Tata Global Beverage’s pas
 
 ![image](https://github.com/Justraim/Predicting-South-African-GDP/assets/42674004/8a565e59-dcfa-4025-960b-3d48666b16f4)
 
+
+
+## 3. Data Visualisation
+The next step is to visualize the data. We can use various types of plots to visualize the patterns and relationships in the data. Here, we will use the matplotlib and seaborn libraries to create plots.
+
+#### Figure 1: GDP over time
+
+#### Figure 2: Investment over time
+
+#### Figure 3: The Real Effective Exchange Rate of the Rand over time
+
+#### Figure 4: Correlation between GDP and Investment and 
+
+#### Figure 5: Correlation between GDP and Real Effective Exchange Rate
+
+
+#### Table 1: Descriptive Summary Statistics Table
+
+
+## 4. Diagnostics
+
+The first step of empirical research is to check for stationarity and if there’s any unit root process on the variables. Otherwise, the regression might be spurious
+
+
+## 5. Model Specifications
+
+
+## 6. Forecasting and Analysis
